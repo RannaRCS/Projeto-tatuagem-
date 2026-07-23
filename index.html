@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="description"
+    content="Blackline Tattoo Studio é um estúdio de tatuagem localizado no Centro do Rio de Janeiro. Especialistas em tatuagens personalizadas, fine line, blackwork e diversos estilos. Agende sua avaliação.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Black line - Tatto Studio | estudio de tatuagem no centro do Rio de Janeiro</title>
+
+  <!--  
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz@0,14..32;1,14..32&family=Teko:wght@700&display=swap"
+    rel="stylesheet" />
+    -->
+
+
+  <link rel="stylesheet" href="css/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body id="inicio">
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="img/logo-black-line.svg" alt="Logotipo Back line" />
+      </div>
+
+      <div class="btn-menu">
+        <div class="bar"></div>
+        <div class="bar"></div>
+        <div class="bar"></div>
+      </div>
+
+      <nav class="menu">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Quem Somos</a>
+        <a href="#artistas">Artistas</a>
+        <a href="#fale-conosco">Fale Conosco</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <!--Quando se usa p de paragrafo vc não consegue mudar a cor de uma palavra do texto pois quebra  alinha tem que se usar span para conseguir mudar a cor de uma palavra. o span não tem formatação ele só marca-->
+        <p class="text-brand">Arte autoral e tatuagem personalizada</p>
+        <h1>Muito mais que um estúdio de tatuagem</h1>
+        <!--o strong serve para fazer a palavra ficar em negrito e no google ele entende que é uma palavra importante para pesquisa do site no google, pode ser usado b para ficar em negrito porem é só estética-->
+        <p>
+          O Blackline Tattoo Studio é um estúdio de tatuagem no
+          <strong>Rio de Janeiro</strong> especializado em tatuagens
+          personalizadas, com artistas experientes em diferentes estilos.
+        </p>
+        <a href="#" class="btn">Agendar avaliação</a>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <div class="container">
+        <div class="sobre-image">
+          <!--Regra nova o google colocar o tamanho total da imagem no html usando wigth e height-->
+          <img src="img/tatuador-black-line.png" alt="descrição da imagem " width="546" height="470" looding="lazy" />
+        </div>
+
+        <div class="sobre-content">
+          <h2>Um estúdio criado por artistas apaixonados</h2>
+          <p>
+            O Blackline Tattoo Studio é um estúdio de tatuagem dedicado à
+            criação de
+            <span class="text-brand">tatuagens autorais e personalizadas.</span>
+            Nosso time reúne tatuadores especializados em diferentes estilos, do
+            fine line ao blackwork.
+          </p>
+          <p>
+            Cada trabalho é desenvolvido com atenção aos detalhes, respeito à
+            ideia do cliente e compromisso com higiene e segurança.
+          </p>
+          <p>
+            Acreditamos que tatuagem é mais do que estética. É expressão
+            pessoal.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="missao">
+      <div class="container">
+        <h2>Nossa missão não é apenas tatuar</h2>
+        <p>É transformar ideias, memórias e símbolos em arte permanente.</p>
+        <a href="#" class="btn">Quero agendar uma avaliação</a>
+      </div>
+    </section>
+
+    <section class="artistas" id="artistas">
+
+      <div class="container">
+        <h2>Nossos artistas</h2>
+        <p>
+          Conheça alguns estilos de tatuagem realizados no Blackline Tattoo
+          Studio. Trabalhamos com diferentes técnicas para criar tatuagens
+          únicas e personalizadas.
+        </p>
+
+        <div class="cards">
+          <div class="swiper swiper-artistas">
+            <div class="swiper-wrapper">
+              <!--tem que usar figure quando a imagem tem legenda. Figcaption é a legenda da imagem-->
+             
+              <div class="swiper-slide">
+                <figure>
+                  <img looding="lazy" src="img/camila_varga.webp" alt="Tatuadora Camila Vargas" width="356"
+                    height="321" />
+                  <figcaption>Camila Vargas</figcaption>
+                </figure>
+              </div>
+
+              <div class="swiper-slide">
+                <figure>
+                  <img looding="lazy" src="img/rafael_nogueira.webp" alt="Tatuador Rafael Nogueira" width="356"
+                    height="321" />
+                  <figcaption>Rafael Nogueira</figcaption>
+                </figure>
+              </div>
+
+              <div class="swiper-slide">
+                <figure>
+                  <img looding="lazy" src="img/marcelo_duarte.webp" alt="Tatuador Marcelo Duarte" width="356"
+                    height="321" />
+                  <figcaption>Marcelo Duarte</figcaption>
+                </figure>
+              </div>
+
+              <div class="swiper-slide">
+                <figure>
+                  <img looding="lazy" src="img/aline_dantas.webp" alt="Tatuador Aline Dantas" width="356"
+                    height="321" />
+                  <figcaption>Aline Dantas</figcaption>
+                </figure>
+              </div>
+
+              <div class="swiper-slide">
+                <figure>
+                  <img looding="lazy" src="img/bruno_soares.webp" alt="Tatuador Bruno Soares" width="356"
+                    height="321" />
+                  <figcaption>Bruno Soares</figcaption>
+                </figure>
+              </div>
+
+            </div>
+            <div class="swiper-pagination"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="agendar">
+      <div class="container">
+        <h2>Agende sua tatuagem</h2>
+        <p>
+          Escolha o estilo de tatuagem, converse com um de nossos artistas e
+          agende sua sessão no estúdio. Cada tatuagem é planejada de forma
+          personalizada para garantir um resultado único.
+        </p>
+        <a href="#" class="btn">Agendar tatuagem</a>
+      </div>
+    </section>
+
+    <section class="depoimentos">
+      <div class="container">
+        <h2>O que nossos clientes dizem</h2>
+
+        <div class="swiper swiper-depoimentos">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="depoimento">
+                <p>
+                  “Fiz minha primeira tatuagem no Blackline e a experiência foi
+                  incrível. O artista entendeu exatamente o que eu queria.”
+                </p>
+                <span class="text-brand">Mariana Souza</span>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div class="depoimento">
+                <p>
+                  “Fiz minha primeira tatuagem no Blackline e a experiência foi
+                  incrível. O artista entendeu exatamente o que eu queria.”
+                </p>
+                <span class="text-brand">Mariana Souza</span>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-button-next"></div>
+          <div class="swiper-button-prev"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="fale-conosco" id="fale-conosco">
+      <div class="container">
+        <div class="content">
+          <h2>Fale com o time da Blackline Tattoo Studio</h2>
+
+          <p>Entre em contato com o Blackline Tattoo Studio para tirar dúvidas, enviar referências ou agendar uma
+            avaliação. Nosso estúdio atende com horário marcado.</p>
+
+          <ul>
+            <li>(21) 2233-4455</li>
+            <li>(21) 99999-1234</li>
+            <li>contato@blacklinetattoo.com.br</li>
+          </ul>
+
+        </div>
+
+
+        <div class="Av. Pres. Vargas, 980 – 12º andar, Centro, Rio de Janeiro / RJ">
+
+          <iframe title=""
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2866.5334075426194!2d-43.1850564!3d-22.9027369!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x997f42b83c66f7%3A0xc286eb2a955a11c2!2sAv.%20Pres.%20Vargas%2C%20980%20-%2012%C2%BA%20andar%20-%20Centro%2C%20Rio%20de%20Janeiro%20-%20RJ%2C%2020071-002!5e1!3m2!1spt-BR!2sbr!4v1781049109089!5m2!1spt-BR!2sbr"
+            width="544" height="422" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <section class="endereco">
+        <h3>Blackline Tattoo Studio</h3>
+        <p>Av. Pres. Vargas, 980 – 12º andar, Centro, Rio de Janeiro / RJ</p>
+      </section>
+
+      <section class="social">
+        <h3>Siga nossas redes</h3>
+        <nav class="icons">
+          <a href="#"><img src="img/instagram.svg" alt="instagram"></a>
+          <a href="#"><img src="img/x.svg" alt="x/twitter"></a>
+          <a href="#"><img src="img/youtube.svg" alt="youtube"></a>
+        </nav>
+
+      </section>
+    </div>
+
+  </footer>
+
+  <div class="info-lgpd">
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tenetur aliquid eveniet perferendis repudiandae eaque
+      voluptatum officiis consequatur quaerat velit. Quibusdam, dolorem? Ratione quaerat iste vitae dicta adipisci,
+      laborum velit, vero rerum sapiente nulla cum molestiae!</p>
+    <button class="btn">Estou de acordo</button>
+  </div>
+
+
+  <script src="js/script.js"></script>
+  <script src="js/lgpd.js"></script>
+  <!-- Swiper JS -->
+  <script src="js/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".swiper-depoimentos", {
+      effect: "flip",
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+  <script>
+    var swiper = new Swiper(".swiper-artistas", {
+      speed: 1000,
+      slidesPerView: 1,
+
+      breakpoints: {
+        573: {
+          slidesPerView: 1.5,
+        },
+
+        768: {
+          slidesPerView: 2,
+        },
+
+        920: {
+          slidesPerView: 2.5,
+        },
+
+        1140: {
+          slidesPerView: 3,
+        },
+      },
+
+      pagination: {
+        el: ".swiper-pagination",
+      },
+      autoplay: {
+        pauseOnMouseEnter: true
+      },
+      mousewheel: {
+        releaseOnEdges: true
+      }
+    });
+  </script>
+
+
+</body>
+
+</html>

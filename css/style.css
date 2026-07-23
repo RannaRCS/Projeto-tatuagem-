@@ -1,0 +1,536 @@
+@font-face {
+    font-family: 'Teko';
+    src: url(../font/Teko.woff2);
+}
+@font-face {
+    font-family: 'Inter';
+    src: url(../font/Inder.woff2);
+}
+
+:root {
+    --brand: #FFCC00;
+    --brand-ligh: #FFE990;
+    --brand-dark: #CAA100;
+    --dark: #14141B;
+    --black: #000000;
+    --light: #DDDDDD;
+    --white: #FFFFFF;
+
+    --swiper-theme-color:var(--brand);
+
+    --font-primary: "Inter", sans-serif;
+    --font-title: "Teko", sans-serif;
+
+    --spacing-xxs: 12px;
+    --spacing-xs: 14px;
+    --spacing-s: 16px;
+    --spacing: 18px;
+    --spacing-m: 20px;
+    --spacing-l: 24px;
+    --spacing-xl: 48px;
+    --spacing-xxl: 64px;
+    --spacing-xxxl: 128px;
+}
+
+
+
+
+/********* RESET  *******/
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--dark);
+    font-family: var(--font-primary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-title);
+    color: var(--white);
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: var(--spacing-xl);
+    line-height: 90%;
+}
+
+a {
+    text-decoration: none;
+}
+
+p {
+    font-size: var(--spacing-s);
+    color: var(--light);
+    line-height: 130%;
+    margin-top: var(--spacing);
+    margin-bottom: var(--spacing);
+}
+
+
+
+
+
+/******  UTILS   ********/
+
+.text-brand {
+    color: var(--brand);
+}
+
+.container {
+    width: 100%;
+    max-width: 1140px;
+    padding-top: var(--spacing-l);
+    padding-bottom: var(--spacing-l);
+    box-sizing: border-box;
+    margin: 0 auto;
+
+}
+
+.btn {
+    display: inline-block;
+    padding: var(--spacing-xxs) var(--spacing-xl);
+    background-image: linear-gradient(to right, var(--brand), var(--brand-dark));
+    margin-top: var(--spacing-l);
+    border-radius: 5px;
+    color: var(--dark);
+    transition: 02s;
+}
+
+
+.btn:hover {
+    background-image: linear-gradient(to left, var(--brand), var(--brand-dark));
+    transform: translateX(3px);
+}
+
+
+
+/******** HEADER ********/
+
+.header {
+    width: 100%;
+    border-top: 3px solid var(--brand);
+    padding-top: var(--spacing-l);
+    padding-bottom: var(--spacing-l);
+    background-color: rgba(0, 0, 0, 0.30);
+
+    position: fixed;
+    width: 100%;
+    top: 0;
+    backdrop-filter: blur(5px);
+
+    z-index: 1000;
+    /*Ficar a frente de outros elemento que tiverem possition*/
+
+
+    /*position:sticky; Vai ser usado no projeto pois ele empurra a imagem e não sobrepom*/
+}
+
+.header .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.menu {
+    display: flex;
+    column-gap: 100px;
+}
+
+.menu a {
+    color: white;
+    font-size: var(--spacing);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: var(--font-title);
+}
+
+.menu a:hover {
+    color: var(--brand);
+}
+
+
+
+/****** HERO  *******/
+.hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/bg_hero.webp);
+    background-size: cover;
+    background-position: top right;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero .container {
+    margin-top: 100px;
+}
+
+.hero h1 {
+    font-size: 112px;
+    line-height: 90%;
+    margin-top: var(--spacing-xxs);
+}
+
+.hero p {
+    font-size: var(--spacing-m);
+    max-width: 832px;
+    margin: 0;
+}
+
+
+/********  Sobre **************/
+
+.sobre {
+    padding-top: var(--spacing-xxxl);
+    padding-bottom: var(--spacing-xxxl);
+}
+
+.sobre .container {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-l);
+}
+
+
+
+/********  Missão **************/
+
+.missao {
+    background-image: url(../img/bg_missao.webp);
+    background-size: cover;
+    background-position: top center;
+    text-align: center;
+    padding-bottom: var(--spacing-xxxl);
+    padding-top: var(--spacing-xxxl);
+}
+
+.missao p {
+    margin: 0;
+}
+
+
+
+/********  Artistas **************/
+
+
+.swiper-artistas{
+    padding-bottom: 40px;
+}
+.artistas {
+    padding-bottom: var(--spacing-xxxl);
+    padding-top: var(--spacing-xxxl);
+}
+
+.artistas p {
+    max-width: 546px;
+}
+
+.artistas .cards {
+    display: flex;
+    column-gap: var(--spacing-l);
+}
+
+.artistas .cards figure {
+    /*Position relative servindo de referencia do position absolute*/
+    position: relative;
+}
+
+.artistas .cards figcaption {
+    background-color: var(--brand);
+    color: var(--dark);
+    padding: 4px 10px;
+    border-radius: 3px;
+
+
+    /*Posição em relação ao elemento pai (desde que ele tenha position) caso contrario será usado o elemento superior que tenha position ou o body
+  Quando se aplica possition absolute não precisa usar diplay inline block pois quando se usa siplay ele deixa de ser um bloco apartir do momento do position */
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+
+}
+
+
+/********  Agendar **************/
+
+.agendar {
+    background-image: url(../img/bg_agende.webp);
+    background-size: cover;
+    padding-bottom: var(--spacing-xxxl);
+    padding-top: var(--spacing-xxxl);
+}
+
+.agendar p {
+    margin: 0;
+    max-width: 736px;
+}
+
+
+/******  depoimento    *****/
+
+.depoimentos {
+    padding: var(--spacing-xxxl) 0;
+    text-align: center;
+}
+
+.depoimento p {
+    font-size: var(--spacing-m);
+    font-style: italic;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+
+/******  fala-conosco  *****/
+
+.fale-conosco{
+    background-color: var(--black);
+    padding-top: var(--spacing-xxxl);
+    padding-bottom: var(--spacing-xxxl);
+}
+
+.fale-conosco .container{
+    display: flex;
+    align-items: center;
+    column-gap: var(--spacing-l);
+}
+
+.fale-conosco .content{
+    color: var(--light);
+    list-style-position: inside;
+}
+
+
+/******  footer *****/
+
+.footer{
+    padding: var(--spacing-xl);
+}
+
+.footer .container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer h3{
+    font-size: var(--spacing);
+}
+
+.footer p{
+    margin: 0;
+}
+
+.icons{
+    display: flex;
+    column-gap: var(--spacing-xxs);
+    justify-content: flex-end;
+}
+
+/******  INFO LGPPD *****/
+
+.info-lgpd{
+    width: 100%;
+    background-color: var(--black);
+    position: fixed;
+    bottom: 0;
+    z-index: 10;
+    border-top: 5px solid var(--brand);
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.d-none{
+    display: none;
+}
+
+/***************************** Responsivo ***************************/
+
+@media (max-width: 1140px){
+
+    :root{
+        --spacing-xxxl: 64px;
+    }
+
+    h2{
+        font-size: 32px;
+    }
+
+    .container{
+        padding-left: var(--spacing-xxs);
+        padding-right: var(--spacing-xxs);
+        /* Faz com que o paddind e o boder não soma no tamanho total da area  */
+        box-sizing: border-box; 
+    }
+
+    .menu{
+        /*display: none;*/
+        transform: translateX(-100%);
+        background-color: var(--black);
+        flex-direction: column;
+        position: absolute;
+        left: 0;
+        top: 110px;
+        width: 100%;
+        height: 100vh;
+
+        transition: 0.5s;
+    }
+    /* Será implementado no JS */
+    .menu-open{
+        /*display: flex;*/
+        transform: translateX(0);
+    }
+
+    .menu a{
+        border-bottom: 3px solid var(--brand-ligh);
+        padding: 36px 12px;
+    }
+
+    .bar{
+        width: 40px;
+        height: 3px;
+        margin-bottom: 3px;
+        background-color: var(--white);
+        transition: 1s;
+    }
+
+/* Usando bar first child é uma diinamica usando o css sem mexer no html, para alterar uma informação dinamica do primeiro filho*/
+    .x .bar:first-child{
+        /* colocar transform é para transformar o x rotate é a rotação e translate é para mexer a possição o primeiro valor é horizontal e o segundo vertical /* colocar transform é para transformar o x rotate é a rotação e translate é para mexer a possição o primeiro valor é horizontal e o segundo vertical 
+        /* transform: rotate(45deg) translate(5px,5px); */
+        /* OUTRO JEITO DE FAZER A ROTAÇÃO É PRIMEIRO MEXENDO NA POSIÇÃO X OU Y E DEPOIS ROTACIONAR ex: */
+        transform: translateY(5px); rotate: 45deg;
+    }
+/* É um jeito de chamar a bar usando numero sem ser a primeira e a ultima, se tiver mais filho só colocar o nomero do filho entre ()  */
+    .x .bar:nth-child(2){
+        transform: translate(-200px);
+        /* opacity é fazer o elemento desaparecer no movimento  */
+        opacity: 0;
+    }
+ /* Usando bar last child é uma diinamica usando o css sem mexer no html, para alterar uma informação dinamica do ultimo filho*/
+    .x .bar:last-child{
+        /* colocar transform é para transformar o x rotate é a rotação e translate é para mexer a possição o primeiro valor é horizontal e o segundo vertical 
+        transform: rotate(-45deg) translate(4px,-3px);*/
+        transform: translateY(-8px);  rotate:-45deg;
+    }
+
+    .hero{
+        height: 600px;
+    }
+
+    .hero h1{
+        font-size: 40px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+
+    .sobre img{
+        width: 400px;
+    }
+
+    .fale-conosco iframe{
+        width: 400px;
+    }
+    
+    .info-lgpd{
+        flex-direction: column;
+    }
+
+}
+
+@media(max-width: 768px){
+    .sobre .container{
+        flex-direction: column;
+        row-gap: var(--spacing-l);
+    }
+
+    .sobre img{
+        width: auto;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .depoimentos p{
+        padding-left: 50px;
+        padding-right: 50px;
+        font-size: var(--spacing);
+    }
+
+    .fale-conosco .container{
+        flex-direction: column;
+        row-gap: var(--spacing-l);
+    }   
+    
+
+
+    .fale-conosco iframe, .map{
+        width: 100%;
+    }
+
+    .footer .container{
+        flex-direction: column;
+        row-gap: var(--spacing-l);
+    }
+
+    .icons{
+        justify-content: flex-start;
+    }
+    
+}
+
+
+/***************************** ERRO 404 ***************************/
+
+.hero-404 {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/bg_404.webp);
+    background-size: cover;
+    background-position: top right;
+
+    display: flex;
+    align-items: center;
+}
+
+.hero-404 .container {
+    margin-top: 100px;
+}
+
+.hero-404 h1 {
+    font-family: var(--font-primary);
+    color: var(--brand);
+    font-size: var(--spacing-m);
+    line-height: 90%;
+    margin-top: var(--spacing-xxs);
+}
+
+.hero-404 p {
+    font-size: var(--spacing-m);
+    max-width: 620px;
+    margin: 0;
+}
+
+.text-brand-404 {
+    color: var(--white);
+    font-size: var(--spacing-xxxl);
+    max-width: 680px;
+}
